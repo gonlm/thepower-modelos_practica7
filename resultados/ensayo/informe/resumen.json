@@ -1,0 +1,67 @@
+{
+  "qwen_base": {
+    "casos": 30,
+    "modelos": [
+      "Qwen/Qwen3-0.6B"
+    ],
+    "rutas": [],
+    "json_valido": 30,
+    "esquema_valido": 29,
+    "categoria_correcta": 14,
+    "prioridad_correcta": 7,
+    "ambas_correctas": 3,
+    "errores": 0,
+    "latencia_mediana_s": 2.8492320209988975,
+    "coste_usd": null
+  },
+  "qwen_fewshot": {
+    "casos": 30,
+    "modelos": [
+      "Qwen/Qwen3-0.6B"
+    ],
+    "rutas": [],
+    "json_valido": 30,
+    "esquema_valido": 27,
+    "categoria_correcta": 15,
+    "prioridad_correcta": 19,
+    "ambas_correctas": 10,
+    "errores": 0,
+    "latencia_mediana_s": 2.8156008330006443,
+    "coste_usd": null
+  },
+  "qwen_lora": {
+    "casos": 30,
+    "modelos": [
+      "Qwen/Qwen3-0.6B"
+    ],
+    "rutas": [],
+    "json_valido": 30,
+    "esquema_valido": 30,
+    "categoria_correcta": 26,
+    "prioridad_correcta": 29,
+    "ambas_correctas": 26,
+    "errores": 0,
+    "latencia_mediana_s": 2.965952208498493,
+    "coste_usd": null
+  },
+  "gemini_base": {
+    "casos": 0,
+    "estado": "PENDIENTE; no hay ejecución"
+  },
+  "gemini_ajustado": {
+    "casos": 0,
+    "estado": "PENDIENTE; no hay ejecución"
+  },
+  "claude_prompt": {
+    "casos": 0,
+    "estado": "PENDIENTE; no hay ejecución"
+  },
+  "remoto_basico": {
+    "casos": 0,
+    "estado": "PENDIENTE; no hay ejecución"
+  },
+  "gemini_openrouter_demo": {
+    "casos": 0,
+    "estado": "PENDIENTE; no hay ejecución"
+  }
+}
